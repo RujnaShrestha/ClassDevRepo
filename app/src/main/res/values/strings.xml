@@ -1,0 +1,15 @@
+<resources>
+    <string name="Rujna_App">ClassDev</string>
+    <string name="title_activity_spotify">SpotifyActivity</string>
+    <string name="title_activity_login">LoginActivity</string>
+    <string name="title_activity_dashboard">DashboardActivity</string>
+    <string name="title_activity_forget_password">ForgetPassword</string>
+    <string name="title_activity_forget">forgetActivity</string>
+    <string name="title_activity_home_screen">HomeScreen</string>
+    <string name="title_activity_add_product">addProduct</string>
+    <string name="title_register">RegistrationActivity</string>
+    <string name="title_activity_splash">SplashScreenActivity</string>
+    <string name="title_activity_splash_screen">SplashScreenActivity</string>
+    <string name="title_activity_shopping_cart">ShoppingCart</string>
+    <string name="title_activity_calculator">CalculatorActivity</string>
+</resources>

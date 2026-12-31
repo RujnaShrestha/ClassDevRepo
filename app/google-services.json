@@ -1,0 +1,30 @@
+{
+  "project_info": {
+    "project_number": "993561406732",
+    "firebase_url": "https://loginexample-553d1-default-rtdb.firebaseio.com",
+    "project_id": "loginexample-553d1",
+    "storage_bucket": "loginexample-553d1.firebasestorage.app"
+  },
+  "client": [
+    {
+      "client_info": {
+        "mobilesdk_app_id": "1:993561406732:android:89e75dc7f90c7065b42d29",
+        "android_client_info": {
+          "package_name": "com.example.classdev"
+        }
+      },
+      "oauth_client": [],
+      "api_key": [
+        {
+          "current_key": "AIzaSyC1lBPe5InrwzY7GNsnQZkiJGD8ofg-ewU"
+        }
+      ],
+      "services": {
+        "appinvite_service": {
+          "other_platform_oauth_client": []
+        }
+      }
+    }
+  ],
+  "configuration_version": "1"
+}
